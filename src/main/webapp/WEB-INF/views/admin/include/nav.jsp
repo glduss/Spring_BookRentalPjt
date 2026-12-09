@@ -1,5 +1,9 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8"
     pageEncoding="UTF-8"%>
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+
+<link href="<c:url value='/resources/css/admin/include/nav.css' />" rel="stylesheet" type="text/css">
+    
 <!DOCTYPE html>
 <nav>
 
@@ -17,13 +21,13 @@
 				<li><a href="#none">도서등록</a></li>
 			</ul>
 		</div>
-	</div>
 	
-	<div class="search">
-		<form action="" method="get" name="search_book_form">
-			<input type="text" name="b_name" placeholder="Enter the name of the book you are looking for.">
-			<input type="button" value="search" onclick="searchBookForm();">
-		</form>
-	</div>
+		<div class="search">
+			<form action="" method="get" name="search_book_form">
+				<input type="text" name="b_name" placeholder="Enter the name of the book you are looking for.">
+				<input type="button" value="search" onclick="searchBookForm();">
+			</form>
+		</div>
 	
+	</div>
 </nav>

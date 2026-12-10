@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 
 @Controller
-@RequestMapping("/admin/memver")
+@RequestMapping("/admin/member")
 public class AdminMemberController {
 	
 	//@Autowired	// ioc 컨테이너에 있음 주입

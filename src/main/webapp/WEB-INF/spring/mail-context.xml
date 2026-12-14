@@ -10,7 +10,7 @@
        		<property name="host" value="smtp.gmail.com" />
        		<property name="port" value="587" />
        		<property name="username" value="glduss@naver.com" />
-       		<property name="password" value="좀 이따"></property>
+       		<property name="password" value="sfobmrhosqtiyqot" />
        		<property name="javaMailProperties">
        			<props>
        				<prop key="mail.smtp.auth">true</prop>

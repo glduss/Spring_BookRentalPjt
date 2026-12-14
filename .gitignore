@@ -15,6 +15,9 @@ release.properties
 .metadata/
 .sts4-cache/
 
+# xml / STS3
+mail-context.xml
+
 # Java
 *.class
 *.jar

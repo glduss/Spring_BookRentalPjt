@@ -18,10 +18,10 @@ import org.springframework.web.servlet.ModelAndView;
 public class AdminMemberController {
 	
 	//@Autowired	// ioc 컨테이너에 있음 주입
-	final private AdminMemberService adminMemberService;
+	final private IAdminMemberService adminMemberService;
 	
 	@Autowired
-	public AdminMemberController(AdminMemberService adminMemberService) {
+	public AdminMemberController(IAdminMemberService adminMemberService) {
 		this.adminMemberService = adminMemberService;
 	}
 	

@@ -9,7 +9,7 @@
        
        		<property name="host" value="smtp.gmail.com" />
        		<property name="port" value="587" />
-       		<property name="username" value="glduss@naver.com" />
+       		<property name="username" value="glduss@naver.com" />		<!-- 구글 smtp 를 사용하면 구글 메일 계정을 이용해야함 -->
        		<property name="password" value="sfobmrhosqtiyqot" />
        		<property name="javaMailProperties">
        			<props>

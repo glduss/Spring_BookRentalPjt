@@ -48,7 +48,7 @@
 		%>
 	
 		<div class="search">
-			<form action="<c:url value="/book/admin/searchBookForm" />" method="get" name="search_book_form">
+			<form action="<c:url value="/book/admin/searchBookConfirm" />" method="get" name="search_book_form">
 				<input type="text" name="b_name" placeholder="Enter the name of the book you are looking for.">
 				<input type="button" value="search" onclick="searchBookForm();">
 			</form>

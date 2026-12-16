@@ -53,6 +53,12 @@ public class BookService {
 		return bookDao.selectBooksByBName(b_name);
 	}
 
+	public BookDto bookDetail(int b_no) {
+		System.out.println(CLASS_NAME.concat("bookDetail()"));
+		
+		return bookDao.selectBookByBNo(b_no);
+	}
+
 	
 	
 }

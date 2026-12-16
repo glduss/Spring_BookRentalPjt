@@ -94,7 +94,7 @@ public class BookController {
 	 * 도서 상세 확인
 	 */
 	@GetMapping("/bookDetail")
-	public String bookDetail(@RequestParam int b_no) {	// 이름이 같으면 @RequestParam 값 생략가능
+	public ModelAndView bookDetail(@RequestParam int b_no) {	// 이름이 같으면 @RequestParam 값 생략가능
 		System.out.println(CLASS_NAME.concat("bookDetail()"));
 		
 		String nextPage = "admin/book/book_detail";
@@ -102,11 +102,10 @@ public class BookController {
 		BookDto bookDto = bookService.bookDetail(b_no);
 		
 		ModelAndView modelAndView = new ModelAndView();
-		
 		modelAndView.setViewName(nextPage);
 		modelAndView.addObject("bookDto", bookDto);
 		
-		return nextPage;
+		return modelAndView;
 	}
 	
 }

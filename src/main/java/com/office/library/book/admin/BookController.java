@@ -9,6 +9,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.multipart.MultipartFile;
+import org.springframework.web.servlet.ModelAndView;
 
 import com.office.library.book.BookDto;
 import com.office.library.book.admin.util.UploadFileService;
@@ -85,6 +86,25 @@ public class BookController {
 				bookService.searchBookConfirm(bookDto.getB_name());
 		
 		model.addAttribute("bookDtos", bookDtos);
+		
+		return nextPage;
+	}
+	
+	/*
+	 * 도서 상세 확인
+	 */
+	@GetMapping("/bookDetail")
+	public String bookDetail(@RequestParam int b_no) {	// 이름이 같으면 @RequestParam 값 생략가능
+		System.out.println(CLASS_NAME.concat("bookDetail()"));
+		
+		String nextPage = "admin/book/book_detail";
+		
+		BookDto bookDto = bookService.bookDetail(b_no);
+		
+		ModelAndView modelAndView = new ModelAndView();
+		
+		modelAndView.setViewName(nextPage);
+		modelAndView.addObject("bookDto", bookDto);
 		
 		return nextPage;
 	}

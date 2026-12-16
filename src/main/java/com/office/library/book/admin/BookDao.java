@@ -136,10 +136,10 @@ public class BookDao {
 		System.out.println(CLASS_NAME.concat("selectBooksByBName"));
 		
 		String sql = "select * from tbl_book "
-					+ "where b_name like = ? "
+					+ "where b_name like ? "
 					+ "order by b_no DESC";
 		
-		List<BookDto> bookDtos = null;
+		List<BookDto> bookDtos = new ArrayList<BookDto>();
 		
 		try {
 			

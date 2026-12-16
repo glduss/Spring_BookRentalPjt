@@ -2,8 +2,8 @@
     pageEncoding="UTF-8"%>
 <script>
 
-	const searchBookFrom = () => {
-		console.log("searchBookFrom()");
+	const searchBookForm = () => {
+		console.log("searchBookForm()");
 		
 		let form = document.search_book_form;
 		if (form.b_name.value === '') {

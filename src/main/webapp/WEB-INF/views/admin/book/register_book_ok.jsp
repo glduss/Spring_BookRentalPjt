@@ -9,7 +9,7 @@
 
 <jsp:include page="../../include/title.jsp" />
 
-<link href="<c:url value='/resources/css/admin/create_account_result.css' />" rel="stylesheet" type="text/css">
+<link href="<c:url value='/resources/css/admin/register_book_result.css' />" rel="stylesheet" type="text/css">
 
 </head>
 <body>
@@ -21,12 +21,9 @@
 	<section>
 		<div id="section_wrap">
 			<div class="word">
-				<h3>CREATE ACCOUNT SUCCESS!!</h3>
+				<h3>REGISTER BOOK SUCCESS!!</h3>
 			</div>
 
-			<div class="login">
-				<a href="<c:url value='/admin/member/loginForm' />">login</a>
-			</div>
 			
 		</div>
 	</section>

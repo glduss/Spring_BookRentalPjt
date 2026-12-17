@@ -62,3 +62,27 @@ section {
 	text-align: left;
 	font-weight: bold;
 }
+
+/* Button */
+#section_wrap div.buttons {
+	width: 1024px;
+	margin: 0 auto;
+	text-align: right;
+}
+
+#section_wrap div.buttons a {
+	display: inline-block;
+	width: 130px;
+	margin: 15px 1px;
+	padding: 8px 0;
+	text-align: center;
+	border: 1px solid #adadad;
+	border-radius: 5px;
+	font-weight: bold;
+	background-color: #f0f0f0;
+	color: #2e2e2e;
+}
+
+#section_wrap div.buttons a:hover {
+	background-color: #dedede;
+}

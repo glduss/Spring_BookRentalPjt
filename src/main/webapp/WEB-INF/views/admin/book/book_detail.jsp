@@ -82,6 +82,17 @@
 			
 			<div class="buttons">
 			
+				<c:url value="/book/admin/modifyBookForm" var="modify_url">
+					<c:param name="b_no" value="${bookDto.b_no }" />
+				</c:url>
+				<a class="modify_book_button" href="${modify_url }">도서수정</a>
+
+				<c:url value="/book/admin/deleteBookConfirm" var="delete_url">
+					<c:param name="b_no" value="${bookDto.b_no }" />
+				</c:url>
+				<a class="delete_book_button" href="${delete_url }">도서삭제</a>
+			
+			
 			</div>
 			
 		</div>

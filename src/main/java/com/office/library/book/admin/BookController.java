@@ -165,4 +165,25 @@ public class BookController {
 		return nextPage;
 	}
 	
+	/*
+	 * 도서 삭제 확인
+	 */
+	@GetMapping("/deleteBookConfirm")
+	public String deleteBookConfirm(HttpSession session, @RequestParam("b_no") int b_no) {
+		System.out.println(CLASS_NAME.concat("deleteBookConfirm()"));
+		
+		System.out.println("b_no :" + b_no);
+		
+		String nextPage = "admin/book/delete_book_ok";
+		
+		Object obj = session.getAttribute("signInedAdminMemberID");
+		if (obj == null) {
+			return "redirect:/admin/member/loginForm";
+		}
+		
+		
+		
+		return nextPage;
+	}
+	
 }

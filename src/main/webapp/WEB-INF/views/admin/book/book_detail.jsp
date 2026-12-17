@@ -58,7 +58,13 @@
 							</tr>	
 							<tr>
 								<td>대출가능</td>
-								<td>${bookDto.b_rental_able}</td>
+								<td>
+									<c:choose>
+										<c:when test="${bookDto.b_rental_able eq '0' }">대출중</c:when>
+										<c:when test="${bookDto.b_rental_able eq '1' }">대출가능</c:when>
+										<c:otherwise>대출불가</c:otherwise>
+									</c:choose>
+								</td>
 							</tr>	
 							<tr>
 								<td>등록일</td>
@@ -72,6 +78,10 @@
 					</li>
 				</ul>
 				
+			</div>
+			
+			<div class="buttons">
+			
 			</div>
 			
 		</div>

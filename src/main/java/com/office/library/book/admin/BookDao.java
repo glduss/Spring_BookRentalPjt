@@ -13,7 +13,7 @@ import com.office.library.book.BookDto;
 @Repository
 public class BookDao {
 	
-	final private String CLASS_NAME = "[BookDao]";
+	final private String CLASS_NAME = "[BookDao] ";
 	
 	final private JdbcTemplate jdbcTemplate;
 	

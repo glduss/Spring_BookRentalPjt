@@ -2,6 +2,8 @@ package com.office.library.book.admin;
 
 import java.util.List;
 
+import javax.servlet.http.HttpSession;
+
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -19,7 +21,7 @@ import com.office.library.book.admin.util.UploadFileService;
 public class BookController {
 	
 	
-	final private String CLASS_NAME = "[BookController]";
+	final private String CLASS_NAME = "[BookController] ";
 	final private UploadFileService uploadFileService;
 
 	final private BookService bookService;
@@ -111,10 +113,17 @@ public class BookController {
 	}
 	
 	@GetMapping("/modifyBookForm")
-	public String modifyBookForm(@RequestParam int b_no, Model model) {
+	public String modifyBookForm(@RequestParam int b_no, 
+								Model model, 
+								HttpSession session) {
+		
 		System.out.println(CLASS_NAME.concat("modifyBookForm()"));
 		
 		String nextPage = "admin/book/modify_book_form";
+		
+		Object obj = session.getAttribute("signInedAdminMemberID");		// 로그인 체크
+		if (obj == null) 
+			return "redirect:/admin/member/loginForm";
 		
 		BookDto bookDto =  bookService.modifyBookForm(b_no);
 		

@@ -9,7 +9,7 @@ import com.office.library.book.BookDto;
 @Service
 public class BookService {
 	
-	final private String CLASS_NAME = "[BookService]";
+	final private String CLASS_NAME = "[BookService] ";
 	
 	final static public int BOOK_ISBN_ALREADY_EXISE = 0;	// 이미 들록된 도서
 	final static public int BOOK_REGISTER_SUCCESS = 1;		// 새 도서 등록 성공

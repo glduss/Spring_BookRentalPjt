@@ -13,17 +13,15 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.servlet.ModelAndView;
 
+import lombok.RequiredArgsConstructor;
+
 @Controller
 @RequestMapping("/admin/member")
+@RequiredArgsConstructor
 public class AdminMemberController {
 	
 	//@Autowired	// ioc 컨테이너에 있음 주입
 	final private IAdminMemberService adminMemberService;
-	
-	@Autowired
-	public AdminMemberController(IAdminMemberService adminMemberService) {
-		this.adminMemberService = adminMemberService;
-	}
 	
 	final private String CLASS_NAME = "[AdminMemberController] ";
 	

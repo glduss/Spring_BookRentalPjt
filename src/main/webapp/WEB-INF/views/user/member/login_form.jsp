@@ -8,9 +8,9 @@
 <meta charset="UTF-8">
 <jsp:include page="../../include/title.jsp" />
 
-<link href="<c:url value='/resources/css/user/create_account_form.css' />" rel="stylesheet" type="text/css">
+<link href="<c:url value='/resources/css/user/login_form.css' />" rel="stylesheet" type="text/css">
 
-<jsp:include page="../include/create_account_form_js.jsp"></jsp:include>
+<jsp:include page="../include/login_form_js.jsp"></jsp:include>
 
 </head>
 <body>
@@ -25,30 +25,19 @@
 		
 			<div class="word">
 			
-				<h3>CREATE ACCOUNT FORM</h3>
+				<h3>LOGIN FORM</h3>
 				
 			</div>
 			
-			<div class="create_account_form">
+			<div class="login_form">
 			
-				<form action="<c:url value='/user/member/createAccountConfirm' />" 
-							name="create_account_form" 
+				<form action="<c:url value='/user/member/loginConfirm' />" 
+							name="login_form" 
 							method="post">
 				
-					<input type="text" name="u_m_id" placeholder="Input new member ID"><br>
-					<input type="password" name="u_m_pw" placeholder="Input new member PW"><br>
-					<input type="password" name="u_m_pw_again" placeholder="Input new member PW AGAIN"><br>
-					<input type="text" name="u_m_name" placeholder="Input new member NAME"><br>
-					
-					<select name="u_m_gender">
-						<option value="">-- SELECT USER GENDER --</option>
-						<option value="M">Man</option>
-						<option value="W">Woman</option>
-					</select><br>
-					
-					<input type="email" name="u_m_mail" placeholder="Input new member MAIL"><br>
-					<input type="text" name="u_m_phone" placeholder="Input new member PHONE"><br>
-					<input type="button" value="create account" onclick="createAccountForm();">
+					<input type="text" name="u_m_id" placeholder="Input member ID"><br>
+					<input type="password" name="u_m_pw" placeholder="Input member PW"><br>
+					<input type="button" value="login" onclick="loginForm();">
 					<input type="reset" value="reset">
 					
 				
@@ -56,9 +45,10 @@
 			
 			</div>
 			
-			<div class="login">
+			<div class="others">
 				
-				<a href="<c:url value='/user/member/loginForm' />">login</a>
+				<a href="<c:url value='/user/member/findPasswordForm' />">find password</a>
+				<a href="<c:url value='/user/member/createAccountForm' />">create account</a>
 			
 			</div>
 		

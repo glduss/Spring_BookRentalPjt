@@ -1,5 +1,7 @@
 package com.office.library.user.member;
 
+import javax.servlet.http.HttpSession;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -60,6 +62,30 @@ public class UserMemberController {
 		System.out.println(CLASS_NAME.concat("loginForm()"));
 		
 		String nextPage = "user/member/login_form";
+		
+		return nextPage;
+	}
+	
+	@PostMapping("/loginConfirm")
+	public String loginConfirm(UserMemberDto userMemberDto, HttpSession session) {
+		System.out.println(CLASS_NAME.concat("loginConfirm()"));
+		
+		String nextPage = "user/member/login_ok";
+		
+		String seletedUserMemberID = 
+				userMemberService.loginConfirm(userMemberDto);
+		
+		if (seletedUserMemberID == null) {
+			
+			nextPage = "user/member/login_ng";
+			
+		} else {
+			
+			session.setAttribute("signInedUserMemberID", seletedUserMemberID);
+			session.setMaxInactiveInterval(60 * 20);		// 기본값은 30분
+			
+			
+		}
 		
 		return nextPage;
 	}

@@ -81,17 +81,22 @@
 			</div>
 			
 			<div class="buttons">
-			
-				<c:url value="/book/admin/modifyBookForm" var="modify_url">
-					<c:param name="b_no" value="${bookDto.b_no }" />
-				</c:url>
-				<a class="modify_book_button" href="${modify_url }">도서수정</a>
+				
+				<c:choose>
+				
+					<c:when test="${bookDto.b_rental_able eq '0' }">
+						<a href="#none">도서중</a>
+					</c:when>
+					
+					<c:when test="${bookDto.b_rental_able eq '1' }">
+						<c:url value="/book/user/rentalBookConfirm" var="rental_url">
+							<c:param name="b_no" value="${bookDto.b_no}" />
+						</c:url>
+						<a class="rental_book_button" href="${rental_url}">도서대출</a>
+					</c:when>
 
-				<c:url value="/book/admin/deleteBookConfirm" var="delete_url">
-					<c:param name="b_no" value="${bookDto.b_no }" />
-				</c:url>
-				<a class="delete_book_button" href="#none" onclick="deleteBook(${bookDto.b_no});">도서삭제</a>
-			
+				</c:choose>
+				
 			
 			</div>
 			

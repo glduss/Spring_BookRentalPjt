@@ -70,7 +70,7 @@ public class UserMemberDao {
 		return result;
 	}
 
-	public UserMemberDto selectUserByUMId(UserMemberDto userMemberDto) {
+	public UserMemberDto selectUserByUMId(String u_m_id) {
 		System.out.println(CLASS_NAME.concat("selectUserByUMId"));
 		
 		String sql = "select * from tbl_user_member where u_m_id = ?";
@@ -82,7 +82,7 @@ public class UserMemberDao {
 			RowMapper<UserMemberDto> rowMapper = 
 					BeanPropertyRowMapper.newInstance(UserMemberDto.class);
 			
-			userMemberDtos = jdbcTemplate.query(sql, rowMapper, userMemberDto.getU_m_id());
+			userMemberDtos = jdbcTemplate.query(sql, rowMapper, u_m_id);
 			
 		} catch (Exception e) {
 			e.printStackTrace();

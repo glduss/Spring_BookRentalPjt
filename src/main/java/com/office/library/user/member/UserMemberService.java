@@ -9,6 +9,8 @@ public interface UserMemberService {
 	final static public int USER_ACCOUNT_CREATE_FAIL = -1;
 	
 	String loginConfirm(UserMemberDto userMemberDto);
+
+	int getUserMemberNo(String valueOf);
 	
 
 }

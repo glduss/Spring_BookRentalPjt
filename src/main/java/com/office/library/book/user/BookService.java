@@ -34,6 +34,10 @@ public class BookService {
 		System.out.println(CLASS_NAME.concat("rentalBookConfirm()"));
 		
 		int result = bookDao.insertRentalBook(b_no, u_m_no);
+		
+		if (result > 0) 
+			result = bookDao.updateBookRentalAble(b_no);
+		
 			
 		return result;
 	}
